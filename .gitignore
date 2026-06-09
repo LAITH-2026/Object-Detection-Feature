@@ -1,0 +1,15 @@
+# Python Environment
+venv/
+.vscode/
+
+# Heavy AI Weights
+*.pt
+*.onnx
+
+# Data & Video Inputs
+*.mp4
+*.avi
+
+# Script Outputs
+*.json
+*_analytics.txt
